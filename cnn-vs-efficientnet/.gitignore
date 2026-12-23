@@ -1,0 +1,8 @@
+data/
+__pycache__/
+.ipynb_checkpoints/
+.ckpt/
+.feat/
+.logs/
+.state.json
+*.pyc
